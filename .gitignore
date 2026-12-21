@@ -15,5 +15,11 @@ src/common/openapi.json
 # Build-kit slices
 .build-kit/.slices*
 
+# All build-kit files for now
+.build-kit/
+
+# All claude files for now
+.claude/
+
 .eventmodelers/
 .claude/settings.local.json

@@ -1,4 +1,19 @@
-# Cloudflare Workers + D1 Event-Sourced Service
+# Kids Stories
+
+A small API for writing and reading picture-book stories for kids. A story has a title, an author, an age range,
+an optional cover image and reading time, and an ordered list of pages, each with text and an optional
+illustration. You can add a story with its first pages, add or remove pages later, reorder them, edit the story's
+details, and delete it.
+
+The whole service was generated from an [Event Model](https://eventmodelers.ai) by the
+[Cloudflare Workers + D1 build kit](https://github.com/jonparker/eventmodelers-cloudflare-d1-kit) for
+[`@eventmodelers/cli`](https://www.npmjs.com/package/@eventmodelers/cli). Each slice on the board became a folder
+under `src/slices/stories/`, with its own command or projection, HTTP route and tests written from the model's
+Given/When/Then scenarios.
+
+Them README.md from the build kit template is below.
+
+## Cloudflare Workers + D1 Event-Sourced Service
 
 An event-sourced backend scaffolded by [`@eventmodelers/cli`](https://www.npmjs.com/package/@eventmodelers/cli).
 It runs as a [Cloudflare Worker](https://developers.cloudflare.com/workers/): [Emmett](https://event-driven-io.github.io/emmett/)
